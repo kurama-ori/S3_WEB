@@ -71,10 +71,10 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
+| [X] | Script `insert_data.sql` créé | Tsitoha | Fait | |
+| [x] | Au moins 4 motos et 4 livreurs | Johan | Fait | |
+| [] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
+| [] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
 | [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
 | [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
 
@@ -82,9 +82,9 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
+| [x] | Formulaire de saisie : date et heure de début | Tsitoha| En cours | |
+| [x] | Formulaire de saisie : date et heure de fin | Johan | En cours | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Johan | En cours | |
 | [ ] | Formulaire de saisie : montant du carburant | | À faire | |
 | [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
 
