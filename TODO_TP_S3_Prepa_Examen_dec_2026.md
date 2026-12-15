@@ -82,11 +82,11 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Formulaire de saisie : date et heure de début | ETU004735| En cours | |
-| [x] | Formulaire de saisie : date et heure de fin | ETU004735 | En cours | |
-| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | ETU004735 | En cours | |
-| [x] | Formulaire de saisie : montant du carburant | ETU004735 | en cours | |
-| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | ETU004735 | en cours | |
+| [x] | Formulaire de saisie : date et heure de début | ETU004735| Fait | |
+| [x] | Formulaire de saisie : date et heure de fin | ETU004735 | Fait | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | ETU004735 | Fait | |
+| [x] | Formulaire de saisie : montant du carburant | ETU004735 | Fait | |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | ETU004735 | Fait | |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
