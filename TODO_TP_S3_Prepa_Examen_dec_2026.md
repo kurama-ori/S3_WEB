@@ -92,13 +92,13 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | 1. Liste par jour des motos et du livreur correspondant | ETU005042| en cours | |
-| [x] | 1.a Colonne « kilomètres effectués » | ETU005042| en cours | |
-| [x] | 1.b Colonne « montant recette » | ETU005042| en cours | |
-| [x] | 1.c Colonne « montant carburant » | ETU005042| en cours | |
-| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | ETU005042| en cours | |
-| [x] | 3. Total du montant bénéfice par jour | ETU005042| en cours | |
-| [x] | 4. Tournées les plus rentables par jour | ETU005042| en cours | |
+| [x] | 1. Liste par jour des motos et du livreur correspondant | ETU005042| Fait |  |
+| [x] | 1.a Colonne « kilomètres effectués » | ETU005042| Fait | |
+| [x] | 1.b Colonne « montant recette » | ETU005042| Fait | |
+| [x] | 1.c Colonne « montant carburant » | ETU005042| Fait | |
+| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | ETU005042| Fait | |
+| [x] | 3. Total du montant bénéfice par jour | ETU005042| Fait | |
+| [x] | 4. Tournées les plus rentables par jour | ETU005042| Fait | |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
