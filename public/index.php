@@ -9,7 +9,9 @@ require __DIR__ . '/../vendor/autoload.php';
 
 $config = require __DIR__ . '/../app/config/config.php';
 
+Flight::set('flight.debug',true);
 session_start();
+Flight::path(__DIR__ . '/../');
 
 Flight::register('db', PDO::class, [
     $config['db_dsn'],

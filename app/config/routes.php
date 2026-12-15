@@ -3,7 +3,10 @@
 use App\Controllers\AuthController;
 use App\Middlewares\AuthMiddleware;
 use App\Controllers\TestController;
+use App\Controllers\TourneesController;
 
 
 Flight::route('GET /', [AuthController::class, 'home']);
 Flight::route('GET /test-db', [TestController::class, 'testDb']);
+Flight::route('GET /tournees', [TourneesController::class, 'tournees']);
+Flight::route('POST /tournee_insert', [TourneesController::class, 'insert']);

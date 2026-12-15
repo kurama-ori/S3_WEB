@@ -15,10 +15,10 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom | Andriamalala Magy Tsitoha |
+| Étudiant 1 : nom, prénom | Andriamalala Magy Tsitoha|
 | Étudiant 1 : numéro étudiant | ETU 4735 |
 | Étudiant 1 : user Git | kurama-ori |
-| Étudiant 2 : nom, prénom | Razafimbelo Anjarasoa Johan |
+| Étudiant 2 : nom, prénom | Razafimbelo Anjarasoa Johan|
 | Étudiant 2 : numéro étudiant | ETU 5042 |
 | Étudiant 2 : user Git | johanRAZA |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL |
@@ -45,25 +45,25 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Dépôt Git créé et partagé avec l'enseignant | Tsitoha | fait | |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Tsitoha | Fait | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Tsitoha | Fait | |
-| [ ] | Connexion à la base configurée et testée | Johan | en cours | |
-| [X] | Répartition des tâches entre les deux membres du binôme | Tsitoha/Johan | Fait |  |
-| [X] | Lecture complète du sujet et liste des questions au besoin | Tsitoha/Johan | Fait | |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | ETU004735 | fait | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | ETU004735 | Fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | ETU004735 | Fait | |
+| [X] | Connexion à la base configurée et testée | ETU005042| Fait | |
+| [X] | Répartition des tâches entre les deux membres du binôme | ETU004735/ETU005042| Fait |  |
+| [X] | Lecture complète du sujet et liste des questions au besoin | ETU004735/ETU005042| Fait | |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | ETU004735  | Fait | |
+| [x] | Modèle conceptuel de données (MCD) dessiné | ETU005042| Fait | |
+| [x] | Modèle logique de données (MLD) rédigé |ETU004735  | Fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | ETU005042| Fait | |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | ETU005042| Fait | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | ETU004735 | Fait | |
+| [x] | Table des pannes de moto (date de début, date de fin) | ETU005042| fait | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | ETU004735 | Fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -71,34 +71,34 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [X] | Script `insert_data.sql` créé | Tsitoha | Fait | |
-| [x] | Au moins 4 motos et 4 livreurs | Johan | Fait | |
-| [] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [X] | Script `insert_data.sql` créé | ETU004735 | Fait | |
+| [x] | Au moins 4 motos et 4 livreurs | ETU005042| Fait | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | ETU004735 | Fait | |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
+| [x] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
 
 ## 3. Saisie des tournées
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Formulaire de saisie : date et heure de début | Tsitoha| En cours | |
-| [x] | Formulaire de saisie : date et heure de fin | Johan | En cours | |
-| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Johan | En cours | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| [x] | Formulaire de saisie : date et heure de début | ETU004735| En cours | |
+| [x] | Formulaire de saisie : date et heure de fin | ETU004735 | En cours | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | ETU004735 | En cours | |
+| [x] | Formulaire de saisie : montant du carburant | ETU004735 | en cours | |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | ETU004735 | en cours | |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | 1. Liste par jour des motos et du livreur correspondant | | À faire | |
-| [ ] | 1.a Colonne « kilomètres effectués » | | À faire | |
-| [ ] | 1.b Colonne « montant recette » | | À faire | |
-| [ ] | 1.c Colonne « montant carburant » | | À faire | |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | | À faire | |
-| [ ] | 3. Total du montant bénéfice par jour | | À faire | |
-| [ ] | 4. Tournées les plus rentables par jour | | À faire | |
+| [x] | 1. Liste par jour des motos et du livreur correspondant | ETU005042| en cours | |
+| [x] | 1.a Colonne « kilomètres effectués » | ETU005042| en cours | |
+| [x] | 1.b Colonne « montant recette » | ETU005042| en cours | |
+| [x] | 1.c Colonne « montant carburant » | ETU005042| en cours | |
+| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | ETU005042| en cours | |
+| [x] | 3. Total du montant bénéfice par jour | ETU005042| en cours | |
+| [x] | 4. Tournées les plus rentables par jour | ETU005042| en cours | |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
@@ -154,8 +154,8 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 | Date | Travail réalisé | Difficultés rencontrées | Prochaine étape |
 |---|---|---|---|
-| | | | |
-| | | | |
+| 14/12/26| Gestion base Mysql | confusion entre binome | creation de la premiere page |
+| 14/12/26| Creation premiere page | restructuration du route.php |  |
 | | | | |
 
 
